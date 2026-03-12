@@ -1,0 +1,55 @@
+[
+  {
+    "id": "d1",
+    "type": "inputNode",
+    "position": {
+      "x": 80,
+      "y": 100
+    },
+    "data": {
+      "label": "A",
+      "value": 0
+    }
+  },
+  {
+    "id": "d2",
+    "type": "inputNode",
+    "position": {
+      "x": 80,
+      "y": 220
+    },
+    "data": {
+      "label": "B",
+      "value": 0
+    }
+  },
+  {
+    "id": "d3",
+    "type": "andNode",
+    "position": {
+      "x": 280,
+      "y": 150
+    },
+    "data": {}
+  },
+  {
+    "id": "d4",
+    "type": "notNode",
+    "position": {
+      "x": 480,
+      "y": 150
+    },
+    "data": {}
+  },
+  {
+    "id": "d5",
+    "type": "outputNode",
+    "position": {
+      "x": 680,
+      "y": 150
+    },
+    "data": {
+      "label": "Q"
+    }
+  }
+]

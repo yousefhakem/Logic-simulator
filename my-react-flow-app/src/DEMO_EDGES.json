@@ -1,0 +1,46 @@
+[
+    {
+      "id": "e1",
+      "type": "signal",
+      "data": {
+        "signal": 0
+      },
+      "source": "d1",
+      "sourceHandle": "out",
+      "target": "d3",
+      "targetHandle": "a"
+    },
+    {
+      "id": "e2",
+      "type": "signal",
+      "data": {
+        "signal": 0
+      },
+      "source": "d2",
+      "sourceHandle": "out",
+      "target": "d3",
+      "targetHandle": "b"
+    },
+    {
+      "id": "e3",
+      "type": "signal",
+      "data": {
+        "signal": 0
+      },
+      "source": "d3",
+      "sourceHandle": "out",
+      "target": "d4",
+      "targetHandle": "a"
+    },
+    {
+      "id": "e4",
+      "type": "signal",
+      "data": {
+        "signal": 0
+      },
+      "source": "d4",
+      "sourceHandle": "out",
+      "target": "d5",
+      "targetHandle": "in"
+    }
+  ]

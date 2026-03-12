@@ -1,0 +1,93 @@
+[
+    {
+      "id": "g_nand_001",
+      "name": "NAND",
+      "color": "#9966ff",
+      "inputDefs": [
+        {
+          "id": "d1",
+          "label": "A"
+        },
+        {
+          "id": "d2",
+          "label": "B"
+        }
+      ],
+      "outputDefs": [
+        {
+          "id": "d5",
+          "label": "Q"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "d1",
+          "type": "inputNode",
+          "position": { "x": 80, "y": 100 },
+          "data": { "label": "A", "value": 0 }
+        },
+        {
+          "id": "d2",
+          "type": "inputNode",
+          "position": { "x": 80, "y": 220 },
+          "data": { "label": "B", "value": 0 }
+        },
+        {
+          "id": "d3",
+          "type": "andNode",
+          "position": { "x": 280, "y": 150 },
+          "data": {}
+        },
+        {
+          "id": "d4",
+          "type": "notNode",
+          "position": { "x": 480, "y": 150 },
+          "data": {}
+        },
+        {
+          "id": "d5",
+          "type": "outputNode",
+          "position": { "x": 680, "y": 150 },
+          "data": { "label": "Q" }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "type": "signal",
+          "data": { "signal": 0 },
+          "source": "d1",
+          "sourceHandle": "out",
+          "target": "d3",
+          "targetHandle": "a"
+        },
+        {
+          "id": "e2",
+          "type": "signal",
+          "data": { "signal": 0 },
+          "source": "d2",
+          "sourceHandle": "out",
+          "target": "d3",
+          "targetHandle": "b"
+        },
+        {
+          "id": "e3",
+          "type": "signal",
+          "data": { "signal": 0 },
+          "source": "d3",
+          "sourceHandle": "out",
+          "target": "d4",
+          "targetHandle": "a"
+        },
+        {
+          "id": "e4",
+          "type": "signal",
+          "data": { "signal": 0 },
+          "source": "d4",
+          "sourceHandle": "out",
+          "target": "d5",
+          "targetHandle": "in"
+        }
+      ]
+    }
+  ]
